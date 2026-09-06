@@ -55,11 +55,9 @@
 # 📊 GitHub Stats
 
 <p align="center">
-
-[![Your GitHub Stats](https://vercel.app)](https://github.com/stats-organization/github-stats-extended)
-
+  <img src="./profile/stats.svg" height="180"/>
+  <img src="./profile/top-langs.svg" height="180"/>
 </p>
-
 ---
 
 # 🧠 Currently Learning
