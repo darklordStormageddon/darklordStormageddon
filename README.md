@@ -58,7 +58,7 @@
 
 <img src="https://github-readme-stats.vercel.app/api?username=darklordStormageddon&show_icons=true&theme=tokyonight" height="180"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=darklordStormageddon&layout=compact&theme=tokyonight" height="180"/>
-
+[![Kimsangmin's GitHub stats](https://github-readme-stats.vercel.app/api?username=사용자명)](https://github.com/사용자명/github-readme-stats)
 </p>
 
 ---
